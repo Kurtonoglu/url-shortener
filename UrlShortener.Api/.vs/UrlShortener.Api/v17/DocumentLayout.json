@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kurto\\source\\repos\\UrlShortener.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B599F1A-6ED4-4815-A4F1-B1E48D4C3087}|UrlShortener.Api\\UrlShortener.Api.csproj|c:\\users\\kurto\\source\\repos\\urlshortener.api\\urlshortener.api\\controllers\\linkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B599F1A-6ED4-4815-A4F1-B1E48D4C3087}|UrlShortener.Api\\UrlShortener.Api.csproj|solutionrelative:urlshortener.api\\controllers\\linkscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B599F1A-6ED4-4815-A4F1-B1E48D4C3087}|UrlShortener.Api\\UrlShortener.Api.csproj|c:\\users\\kurto\\source\\repos\\urlshortener.api\\urlshortener.api\\dtos\\updateslugdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B599F1A-6ED4-4815-A4F1-B1E48D4C3087}|UrlShortener.Api\\UrlShortener.Api.csproj|solutionrelative:urlshortener.api\\dtos\\updateslugdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateSlugDto.cs",
+              "DocumentMoniker": "C:\\Users\\Kurto\\source\\repos\\UrlShortener.Api\\UrlShortener.Api\\Dtos\\UpdateSlugDto.cs",
+              "RelativeDocumentMoniker": "UrlShortener.Api\\Dtos\\UpdateSlugDto.cs",
+              "ToolTip": "C:\\Users\\Kurto\\source\\repos\\UrlShortener.Api\\UrlShortener.Api\\Dtos\\UpdateSlugDto.cs",
+              "RelativeToolTip": "UrlShortener.Api\\Dtos\\UpdateSlugDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:47:31.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LinksController.cs",
+              "DocumentMoniker": "C:\\Users\\Kurto\\source\\repos\\UrlShortener.Api\\UrlShortener.Api\\Controllers\\LinksController.cs",
+              "RelativeDocumentMoniker": "UrlShortener.Api\\Controllers\\LinksController.cs",
+              "ToolTip": "C:\\Users\\Kurto\\source\\repos\\UrlShortener.Api\\UrlShortener.Api\\Controllers\\LinksController.cs",
+              "RelativeToolTip": "UrlShortener.Api\\Controllers\\LinksController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:13:30.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

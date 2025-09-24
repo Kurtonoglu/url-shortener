@@ -1,0 +1,13 @@
+# ----- Visual Studio / .NET -----
+bin/
+obj/
+*.user
+*.suo
+*.dbmdl
+*.log
+
+# ----- Node / Angular -----
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log

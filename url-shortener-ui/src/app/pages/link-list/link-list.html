@@ -1,0 +1,81 @@
+<div class="max-w-4xl mx-auto mt-8 p-6 bg-white rounded-xl shadow-md">
+  <h1 class="text-2xl font-bold mb-6 text-center">📎 UrlShortener</h1>
+
+  <!-- Forma za dodavanje linka -->
+  <div class="flex gap-2 mb-6">
+    <input 
+      type="text" 
+      placeholder="Target URL" 
+      class="border rounded px-3 py-2 w-1/2 focus:outline-none focus:ring-2 focus:ring-blue-500" 
+      [(ngModel)]="newLink.targetUrl"
+    />
+    <input 
+      type="text" 
+      placeholder="Slug (opciono)" 
+      class="border rounded px-3 py-2 w-1/3 focus:outline-none focus:ring-2 focus:ring-green-500" 
+      [(ngModel)]="newLink.slug"
+    />
+    <button 
+      (click)="addLink()" 
+      class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 disabled:opacity-50"
+      [disabled]="creating"
+    >
+      Add
+    </button>
+  </div>
+
+  <!-- Lista linkova -->
+  <div *ngIf="links.length > 0; else noLinks" class="space-y-3">
+    <div *ngFor="let link of links" 
+         class="p-4 bg-gray-50 rounded-lg shadow flex justify-between items-center">
+
+      <!-- Lijevi dio -->
+      <div>
+        <ng-container *ngIf="!editMode[link.id]; else editSlug">
+          <p class="font-semibold inline">{{ link.slug }}</p>
+          <button (click)="startEdit(link)"
+                  class="ml-2 text-sm text-indigo-600 hover:underline">
+            Edit
+          </button>
+        </ng-container>
+
+        <ng-template #editSlug>
+          <div class="flex items-center gap-2">
+            <input [(ngModel)]="editedSlug[link.id]" 
+                  class="border rounded-lg px-3 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 w-32" />
+            <button (click)="saveEdit(link)" 
+                    class="px-3 py-1 bg-blue-600 text-white text-sm rounded-lg hover:bg-blue-700">
+              Save
+            </button>
+            <button (click)="cancelEdit(link)" 
+                    class="px-3 py-1 bg-gray-300 text-sm rounded-lg hover:bg-gray-400">
+              Cancel
+            </button>
+          </div>
+        </ng-template>
+
+        <a [href]="link.targetUrl" target="_blank" class="block text-blue-600 underline">
+          {{ link.targetUrl }}
+        </a>
+        <p class="text-sm text-gray-500">Created: {{ link.createdAt | date:'short' }}</p>
+      </div>
+
+      <!-- Desni dio -->
+      <div class="flex gap-2">
+        <a [href]="shortUrl(link.slug)" target="_blank" 
+           class="px-3 py-1 bg-green-600 text-white rounded hover:bg-green-700">
+          Open
+        </a>
+        <button (click)="deleteLink(link.id)" 
+                class="px-3 py-1 bg-red-600 text-white rounded hover:bg-red-700">
+          Delete
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Empty state -->
+  <ng-template #noLinks>
+    <p class="text-gray-500 italic text-center">No links yet.</p>
+  </ng-template>
+</div>
